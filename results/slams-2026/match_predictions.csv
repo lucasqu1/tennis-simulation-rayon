@@ -1,0 +1,29 @@
+field,round,match_in_round,player_a,player_b,probability_a,actual_winner,winner_probability,status,included_in_accuracy,correct_pick_credit,brier_score
+Australian Open 2026 men's singles,QF,1,Carlos Alcaraz,Alex de Minaur,0.747055177,Carlos Alcaraz,0.747055177,completed,true,1.0,0.063981084
+Australian Open 2026 men's singles,QF,2,Alexander Zverev,Learner Tien,0.768246802,Alexander Zverev,0.768246802,completed,true,1.0,0.053709545
+Australian Open 2026 men's singles,QF,3,Lorenzo Musetti,Novak Djokovic,0.462014631,Novak Djokovic,0.537985369,retirement,false,,
+Australian Open 2026 men's singles,QF,4,Ben Shelton,Jannik Sinner,0.258064516,Jannik Sinner,0.741935484,completed,true,1.0,0.066597294
+Australian Open 2026 men's singles,SF,1,Carlos Alcaraz,Alexander Zverev,0.702419120,Carlos Alcaraz,0.702419120,completed,true,1.0,0.088554380
+Australian Open 2026 men's singles,SF,2,Novak Djokovic,Jannik Sinner,0.293611794,Novak Djokovic,0.293611794,completed,true,0.0,0.498984298
+Australian Open 2026 men's singles,F,1,Carlos Alcaraz,Novak Djokovic,0.715983363,Carlos Alcaraz,0.715983363,completed,true,1.0,0.080665450
+Roland Garros 2026 men's singles,QF,1,Matteo Berrettini,Matteo Arnaldi,0.499573015,Matteo Arnaldi,0.500426985,retirement,false,,
+Roland Garros 2026 men's singles,QF,2,Félix Auger-Aliassime,Flavio Cobolli,0.633802817,Flavio Cobolli,0.366197183,completed,true,0.0,0.401706011
+Roland Garros 2026 men's singles,QF,3,Jakub Menšík,João Fonseca,0.519262982,Jakub Menšík,0.519262982,completed,true,1.0,0.231108081
+Roland Garros 2026 men's singles,QF,4,Rafael Jódar,Alexander Zverev,0.203879431,Alexander Zverev,0.796120569,completed,true,1.0,0.041566822
+Roland Garros 2026 men's singles,SF,1,Matteo Arnaldi,Flavio Cobolli,0.200273411,Flavio Cobolli,0.799726589,walkover,false,,
+Roland Garros 2026 men's singles,SF,2,Jakub Menšík,Alexander Zverev,0.213645762,Alexander Zverev,0.786354238,completed,true,1.0,0.045644511
+Roland Garros 2026 men's singles,F,1,Flavio Cobolli,Alexander Zverev,0.290863891,Alexander Zverev,0.709136109,completed,true,1.0,0.084601803
+Wimbledon 2026 men's singles,QF,1,Jannik Sinner,Jan-Lennard Struff,0.943594780,Jannik Sinner,0.943594780,completed,true,1.0,0.003181549
+Wimbledon 2026 men's singles,QF,2,Félix Auger-Aliassime,Novak Djokovic,0.538650307,Novak Djokovic,0.461349693,completed,true,0.0,0.290144153
+Wimbledon 2026 men's singles,QF,3,Flavio Cobolli,Arthur Fery,0.863488894,Arthur Fery,0.136511106,completed,true,0.0,0.745613071
+Wimbledon 2026 men's singles,QF,4,Taylor Fritz,Alexander Zverev,0.340669418,Alexander Zverev,0.659330582,completed,true,1.0,0.116055652
+Wimbledon 2026 men's singles,SF,1,Jannik Sinner,Novak Djokovic,0.781522371,Jannik Sinner,0.781522371,completed,true,1.0,0.047732474
+Wimbledon 2026 men's singles,SF,2,Arthur Fery,Alexander Zverev,0.070699237,Alexander Zverev,0.929300763,completed,true,1.0,0.004998382
+Wimbledon 2026 men's singles,F,1,Jannik Sinner,Alexander Zverev,0.651647287,Jannik Sinner,0.651647287,completed,true,1.0,0.121349613
+US Open 2026 men's singles,QF,1,Alexander Zverev,Botic van de Zandschulp,0.899745900,Alexander Zverev,0.899745900,completed,true,1.0,0.010050885
+US Open 2026 men's singles,QF,2,Karen Khachanov,Alexander Blockx,0.429272281,Karen Khachanov,0.429272281,retirement,false,,
+US Open 2026 men's singles,QF,3,Frances Tiafoe,Alex Michelsen,0.714666667,Frances Tiafoe,0.714666667,completed,true,1.0,0.081415111
+US Open 2026 men's singles,QF,4,Ben Shelton,Carlos Alcaraz,0.327067669,Ben Shelton,0.327067669,completed,true,0.0,0.452837922
+US Open 2026 men's singles,SF,1,Alexander Zverev,Karen Khachanov,0.881221719,Alexander Zverev,0.881221719,completed,true,1.0,0.014108280
+US Open 2026 men's singles,SF,2,Frances Tiafoe,Ben Shelton,0.435064935,Ben Shelton,0.564935065,completed,true,1.0,0.189281498
+US Open 2026 men's singles,F,1,Alexander Zverev,Ben Shelton,0.691215617,Alexander Zverev,0.691215617,completed,true,1.0,0.095347795

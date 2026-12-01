@@ -1,0 +1,28 @@
+{
+  "name": "Wimbledon 2026 men's singles",
+  "surface": "grass",
+  "ranking_date": "2026-06-29",
+  "strength_model": "strength = ATP ranking points at the start-of-event snapshot; no fitted parameters",
+  "players": [
+    {"name": "Jannik Sinner", "strength": 13450, "rank": 1},
+    {"name": "Jan-Lennard Struff", "strength": 804, "rank": 74},
+    {"name": "Félix Auger-Aliassime", "strength": 4390, "rank": 4},
+    {"name": "Novak Djokovic", "strength": 3760, "rank": 7},
+    {"name": "Flavio Cobolli", "strength": 3460, "rank": 10},
+    {"name": "Arthur Fery", "strength": 547, "rank": 114},
+    {"name": "Taylor Fritz", "strength": 3715, "rank": 8},
+    {"name": "Alexander Zverev", "strength": 7190, "rank": 3}
+  ],
+  "historical_slots": [0, 1, 2, 3, 4, 5, 6, 7],
+  "actual_results": {
+    "winners": [0, 3, 5, 7, 0, 7, 0],
+    "statuses": ["completed", "completed", "completed", "completed", "completed", "completed", "completed"]
+  },
+  "sources": [
+    "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+    "https://en.wikipedia.org/wiki/2026_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+    "https://rankingshub.app/rankings/tennis/men/arthur-fery-gb/",
+    "https://rankingshub.app/rankings/tennis/men/jan-lennard-struff-de/"
+  ],
+  "notes": "Quarterfinal-stage forecast using June 29 points. Fery's 547 points and Struff's 804 points come from the dated ranking-history rows, not their rankings after Wimbledon. The grass surface is metadata only; this baseline does not adjust strengths for grass."
+}

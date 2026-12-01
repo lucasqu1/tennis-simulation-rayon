@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-11-29T21:55:35.462639-05:00",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "architecture": "arm64",
+  "logical_cpus_reported": 8,
+  "python": "3.12.1",
+  "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)",
+  "cargo": "cargo 1.98.1 (797e8a9bc 2026-08-05)",
+  "profile": "release",
+  "parallel_threads": 4,
+  "outcome_trials": 100000,
+  "benchmark_sizes": [
+    100,
+    10000,
+    1000000
+  ],
+  "benchmark_repeats": 5,
+  "seed": 42,
+  "timing_scope": "Rust simulation only; parsing, pool creation, warmup, and output excluded",
+  "warmup_trials": "min(requested trials, 1000) before each measurement",
+  "mode_order": "sequential first on odd repeats, parallel first on even repeats",
+  "bracket_order": "seeded then random within each invocation",
+  "benchmark_scenario": "gradual",
+  "note": "Timings depend on hardware, power settings, and competing workloads.",
+  "cpu_model": "unavailable"
+}

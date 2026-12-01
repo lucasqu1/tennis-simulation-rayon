@@ -1,0 +1,30 @@
+{
+  "name": "Roland Garros 2026 men's singles",
+  "surface": "clay",
+  "ranking_date": "2026-05-25",
+  "strength_model": "strength = ATP ranking points at the start-of-event snapshot; no fitted parameters",
+  "players": [
+    {"name": "Matteo Berrettini", "strength": 585, "rank": 105},
+    {"name": "Matteo Arnaldi", "strength": 586, "rank": 104},
+    {"name": "Félix Auger-Aliassime", "strength": 4050, "rank": 6},
+    {"name": "Flavio Cobolli", "strength": 2340, "rank": 14},
+    {"name": "Jakub Menšík", "strength": 1550, "rank": 27},
+    {"name": "João Fonseca", "strength": 1435, "rank": 30},
+    {"name": "Rafael Jódar", "strength": 1461, "rank": 29},
+    {"name": "Alexander Zverev", "strength": 5705, "rank": 3}
+  ],
+  "historical_slots": [0, 1, 2, 3, 4, 5, 6, 7],
+  "actual_results": {
+    "winners": [1, 3, 4, 7, 3, 7, 7],
+    "statuses": ["retirement", "completed", "completed", "completed", "walkover", "completed", "completed"]
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026_French_Open_%E2%80%93_Men%27s_singles",
+    "https://rankingshub.app/rankings/tennis/men/matteo-arnaldi-it/",
+    "https://rankingshub.app/rankings/tennis/men/matteo-berrettini-it/",
+    "https://hiyun0727.blogspot.com/2026/05/atp-ranking-20260525.html",
+    "https://www.rolandgarros.com/en-us/article/2026-edition-berrettini-retires-to-send-arnaldi-into-semis",
+    "https://www.rolandgarros.com/en-us/article/2026-edition-arnaldi-illness-sends-cobolli-through-to-first-slam-final"
+  ],
+  "notes": "Quarterfinal-stage forecast with fixed May 25 strengths and no surface adjustment. Berrettini retired against Arnaldi in the actual quarterfinal; Arnaldi later withdrew before the semifinal, advancing Cobolli by walkover. Both are excluded from completed-match accuracy; neither outcome is forced in the simulation."
+}

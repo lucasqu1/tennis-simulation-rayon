@@ -1,0 +1,26 @@
+{
+  "name": "Australian Open 2026 men's singles",
+  "surface": "hard",
+  "ranking_date": "2026-01-19",
+  "strength_model": "strength = ATP ranking points at the start-of-event snapshot; no fitted parameters",
+  "players": [
+    {"name": "Carlos Alcaraz", "strength": 12050, "rank": 1},
+    {"name": "Alex de Minaur", "strength": 4080, "rank": 6},
+    {"name": "Alexander Zverev", "strength": 5105, "rank": 3},
+    {"name": "Learner Tien", "strength": 1540, "rank": 29},
+    {"name": "Lorenzo Musetti", "strength": 4105, "rank": 5},
+    {"name": "Novak Djokovic", "strength": 4780, "rank": 4},
+    {"name": "Ben Shelton", "strength": 4000, "rank": 7},
+    {"name": "Jannik Sinner", "strength": 11500, "rank": 2}
+  ],
+  "historical_slots": [0, 1, 2, 3, 4, 5, 6, 7],
+  "actual_results": {
+    "winners": [0, 2, 5, 7, 0, 5, 0],
+    "statuses": ["completed", "completed", "retirement", "completed", "completed", "completed", "completed"]
+  },
+  "sources": [
+    "https://ausopen.com/draws",
+    "https://en.wikipedia.org/wiki/2026_Australian_Open_%E2%80%93_Men%27s_singles"
+  ],
+  "notes": "Quarterfinal-stage forecast conditional on these eight players qualifying. January 19 ranking points precede the quarterfinals; they are not post-event points. Musetti retired in the actual quarterfinal against Djokovic. The simulation does not anticipate injuries or force the observed winners."
+}

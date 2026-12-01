@@ -1,0 +1,64 @@
+{
+  "recorded_at": "2026-12-01T15:39:50.310692-05:00",
+  "platform": "macOS-26.5-arm64-arm-64bit",
+  "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)",
+  "profile": "release",
+  "trials": 1000000,
+  "seed": 42,
+  "parallel_threads": 4,
+  "policies": [
+    "historical",
+    "seeded",
+    "random"
+  ],
+  "sequential_parallel_counts_match": true,
+  "inputs": [
+    {
+      "file": "australian-open.json",
+      "sha256": "73861130c0c6fdb2800eb8aa02f7398cca799eaf18524af979684eb7133e630b",
+      "sources": [
+        "https://ausopen.com/draws",
+        "https://en.wikipedia.org/wiki/2026_Australian_Open_%E2%80%93_Men%27s_singles"
+      ]
+    },
+    {
+      "file": "roland-garros.json",
+      "sha256": "8a2f9fa241c758cb7b4327a9897ce5a977fb766d813d7402cc8d06fd4fa38087",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2026_French_Open_%E2%80%93_Men%27s_singles",
+        "https://rankingshub.app/rankings/tennis/men/matteo-arnaldi-it/",
+        "https://rankingshub.app/rankings/tennis/men/matteo-berrettini-it/",
+        "https://hiyun0727.blogspot.com/2026/05/atp-ranking-20260525.html",
+        "https://www.rolandgarros.com/en-us/article/2026-edition-berrettini-retires-to-send-arnaldi-into-semis",
+        "https://www.rolandgarros.com/en-us/article/2026-edition-arnaldi-illness-sends-cobolli-through-to-first-slam-final"
+      ]
+    },
+    {
+      "file": "wimbledon.json",
+      "sha256": "7e0c26a78b1e4a92208dac93559b280a6bed054b038b53619020b78f1ba2312c",
+      "sources": [
+        "https://www.wimbledon.com/en_GB/scores/draws/2026_MS_draw.pdf",
+        "https://en.wikipedia.org/wiki/2026_Wimbledon_Championships_%E2%80%93_Men%27s_singles",
+        "https://rankingshub.app/rankings/tennis/men/arthur-fery-gb/",
+        "https://rankingshub.app/rankings/tennis/men/jan-lennard-struff-de/"
+      ]
+    },
+    {
+      "file": "us-open.json",
+      "sha256": "c6478175d7156ed82a01c148ed4e7630f00bed951ac6c420c634d4cfaca89bbb",
+      "sources": [
+        "https://www.usopen.org/amp/en_US/news/articles/2026-09-08/2026_us_open_mens_quarterfinals_breakdown.html",
+        "https://en.wikipedia.org/wiki/2026_US_Open_%E2%80%93_Men%27s_singles",
+        "https://www.tennis.esp.br/rankings?circuito=ATP&data=2026-08-31",
+        "https://www.usopen.org/en_US/news/articles/2026-09-09/alexander_blockx_on_his_2026_us_open_qf_retirement_it_just_kept_getting_worse.html"
+      ]
+    }
+  ],
+  "cargo_lock_sha256": "cccba8f4e36f3d8c0b1b7550c77bcd77d8338b4d5dfdd8b17c73872e70cd5366",
+  "completed_matches": 24,
+  "excluded_matches": 4,
+  "pooled_accuracy": 0.7916666666666666,
+  "pooled_brier_score": 0.159551486,
+  "evaluation": "Actual completed matchups with strengths frozen at the ranking snapshot. Retirements and walkovers excluded. No tuning on these outcomes.",
+  "timing": "One warmed measurement per mode and policy; these timings are not a repeated benchmark."
+}

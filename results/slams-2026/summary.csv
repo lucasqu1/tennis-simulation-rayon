@@ -1,0 +1,5 @@
+field,ranking_date,actual_champion,most_likely_champion,historical_champion_percentage,seeded_champion_percentage,random_champion_percentage,completed_matches,excluded_matches,correct_pick_credit,accuracy_percentage,brier_score,coinflip_brier_score
+Australian Open 2026 men's singles,2026-01-19,Carlos Alcaraz,Carlos Alcaraz,34.3226,39.7019,32.9528,6,1,5.0,83.3333,0.142082,0.250000
+Roland Garros 2026 men's singles,2026-05-25,Alexander Zverev,Alexander Zverev,42.3136,46.7997,41.7602,5,2,4.0,80.0000,0.160925,0.250000
+Wimbledon 2026 men's singles,2026-06-29,Jannik Sinner,Jannik Sinner,52.6209,52.9752,46.3751,7,0,5.0,71.4286,0.189868,0.250000
+US Open 2026 men's singles,2026-08-31,Alexander Zverev,Alexander Zverev,48.4414,42.0750,38.1678,6,1,5.0,83.3333,0.140507,0.250000

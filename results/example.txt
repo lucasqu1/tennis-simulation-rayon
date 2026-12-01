@@ -1,0 +1,32 @@
+Scenario: gradual | trials per policy: 100000 | seed: 42
+Timing excludes parsing, pool creation, warmup, and output.
+
+seeded bracket
+Seed  Player    Strength         Wins   Champion %
+   1  Avery          8.0        33555      33.555%
+   2  Blake          7.0        24474      24.474%
+   3  Casey          6.0        17208      17.208%
+   4  Drew           5.0        11493      11.493%
+   5  Emery          4.0         7267       7.267%
+   6  Finley         3.0         4039       4.039%
+   7  Gray           2.0         1662       1.662%
+   8  Harper         1.0          302       0.302%
+Total: 100000 champions
+sequential: 0.022205 s (1 thread(s))
+parallel: 0.007999 s (4 thread(s))
+Counts match exactly. Speedup (sequential / parallel): 2.78x
+
+random bracket
+Seed  Player    Strength         Wins   Champion %
+   1  Avery          8.0        27147      27.147%
+   2  Blake          7.0        22575      22.575%
+   3  Casey          6.0        18196      18.196%
+   4  Drew           5.0        13838      13.838%
+   5  Emery          4.0         9622       9.622%
+   6  Finley         3.0         5625       5.625%
+   7  Gray           2.0         2455       2.455%
+   8  Harper         1.0          542       0.542%
+Total: 100000 champions
+sequential: 0.025329 s (1 thread(s))
+parallel: 0.007787 s (4 thread(s))
+Counts match exactly. Speedup (sequential / parallel): 3.25x

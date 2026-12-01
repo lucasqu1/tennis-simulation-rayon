@@ -1,0 +1,49 @@
+field,bracket,mode,trials,seed,threads,player_id,player,strength,wins,percentage,standard_error_pp,elapsed_seconds
+US Open 2026 men's singles,historical,sequential,1000000,42,1,1,Alexander Zverev,7790,484414,48.441400,0.049976,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,2,Botic van de Zandschulp,868,7289,0.728900,0.008506,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,3,Karen Khachanov,1050,13894,1.389400,0.011705,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,4,Alexander Blockx,1396,28216,2.821600,0.016559,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,5,Frances Tiafoe,2680,82417,8.241700,0.027500,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,6,Alex Michelsen,1070,9375,0.937500,0.009637,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,7,Ben Shelton,3480,82858,8.285800,0.027567,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,8,Carlos Alcaraz,7160,291537,29.153700,0.045447,0.247667166
+US Open 2026 men's singles,historical,parallel,1000000,42,4,1,Alexander Zverev,7790,484414,48.441400,0.049976,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,2,Botic van de Zandschulp,868,7289,0.728900,0.008506,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,3,Karen Khachanov,1050,13894,1.389400,0.011705,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,4,Alexander Blockx,1396,28216,2.821600,0.016559,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,5,Frances Tiafoe,2680,82417,8.241700,0.027500,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,6,Alex Michelsen,1070,9375,0.937500,0.009637,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,7,Ben Shelton,3480,82858,8.285800,0.027567,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,8,Carlos Alcaraz,7160,291537,29.153700,0.045447,0.110901708
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,1,Alexander Zverev,7790,420750,42.075000,0.049368,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,2,Botic van de Zandschulp,868,4674,0.467400,0.006821,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,3,Karen Khachanov,1050,7058,0.705800,0.008371,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,4,Alexander Blockx,1396,15630,1.563000,0.012404,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,5,Frances Tiafoe,2680,72001,7.200100,0.025849,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,6,Alex Michelsen,1070,7777,0.777700,0.008784,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,7,Ben Shelton,3480,117250,11.725000,0.032172,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,8,Carlos Alcaraz,7160,354860,35.486000,0.047847,0.219831292
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,1,Alexander Zverev,7790,420750,42.075000,0.049368,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,2,Botic van de Zandschulp,868,4674,0.467400,0.006821,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,3,Karen Khachanov,1050,7058,0.705800,0.008371,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,4,Alexander Blockx,1396,15630,1.563000,0.012404,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,5,Frances Tiafoe,2680,72001,7.200100,0.025849,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,6,Alex Michelsen,1070,7777,0.777700,0.008784,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,7,Ben Shelton,3480,117250,11.725000,0.032172,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,8,Carlos Alcaraz,7160,354860,35.486000,0.047847,0.064972792
+US Open 2026 men's singles,random,sequential,1000000,42,1,1,Alexander Zverev,7790,381678,38.167800,0.048580,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,2,Botic van de Zandschulp,868,8995,0.899500,0.009441,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,3,Karen Khachanov,1050,13907,1.390700,0.011711,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,4,Alexander Blockx,1396,24968,2.496800,0.015603,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,5,Frances Tiafoe,2680,84285,8.428500,0.027781,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,6,Alex Michelsen,1070,14347,1.434700,0.011892,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,7,Ben Shelton,3480,127603,12.760300,0.033365,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,8,Carlos Alcaraz,7160,344217,34.421700,0.047511,0.247779541
+US Open 2026 men's singles,random,parallel,1000000,42,4,1,Alexander Zverev,7790,381678,38.167800,0.048580,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,2,Botic van de Zandschulp,868,8995,0.899500,0.009441,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,3,Karen Khachanov,1050,13907,1.390700,0.011711,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,4,Alexander Blockx,1396,24968,2.496800,0.015603,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,5,Frances Tiafoe,2680,84285,8.428500,0.027781,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,6,Alex Michelsen,1070,14347,1.434700,0.011892,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,7,Ben Shelton,3480,127603,12.760300,0.033365,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,8,Carlos Alcaraz,7160,344217,34.421700,0.047511,0.068511583

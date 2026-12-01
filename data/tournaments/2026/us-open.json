@@ -1,0 +1,28 @@
+{
+  "name": "US Open 2026 men's singles",
+  "surface": "hard",
+  "ranking_date": "2026-08-31",
+  "strength_model": "strength = ATP ranking points at the start-of-event snapshot; no fitted parameters",
+  "players": [
+    {"name": "Alexander Zverev", "strength": 7790, "rank": 2},
+    {"name": "Botic van de Zandschulp", "strength": 868, "rank": 70},
+    {"name": "Karen Khachanov", "strength": 1050, "rank": 50},
+    {"name": "Alexander Blockx", "strength": 1396, "rank": 34},
+    {"name": "Frances Tiafoe", "strength": 2680, "rank": 12},
+    {"name": "Alex Michelsen", "strength": 1070, "rank": 46},
+    {"name": "Ben Shelton", "strength": 3480, "rank": 9},
+    {"name": "Carlos Alcaraz", "strength": 7160, "rank": 3}
+  ],
+  "historical_slots": [0, 1, 2, 3, 4, 5, 6, 7],
+  "actual_results": {
+    "winners": [0, 2, 4, 6, 0, 6, 0],
+    "statuses": ["completed", "retirement", "completed", "completed", "completed", "completed", "completed"]
+  },
+  "sources": [
+    "https://www.usopen.org/amp/en_US/news/articles/2026-09-08/2026_us_open_mens_quarterfinals_breakdown.html",
+    "https://en.wikipedia.org/wiki/2026_US_Open_%E2%80%93_Men%27s_singles",
+    "https://www.tennis.esp.br/rankings?circuito=ATP&data=2026-08-31",
+    "https://www.usopen.org/en_US/news/articles/2026-09-09/alexander_blockx_on_his_2026_us_open_qf_retirement_it_just_kept_getting_worse.html"
+  ],
+  "notes": "Quarterfinal-stage forecast with August 31 points. The original tournament seeds differ from the world ranks recorded here. Blockx retired in the actual quarterfinal against Khachanov; that match is excluded from completed-match accuracy. Observed results never determine simulated winners."
+}

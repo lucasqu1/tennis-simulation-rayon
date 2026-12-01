@@ -1,0 +1,193 @@
+field,bracket,mode,trials,seed,threads,player_id,player,strength,wins,percentage,standard_error_pp,elapsed_seconds
+Australian Open 2026 men's singles,historical,sequential,1000000,42,1,1,Carlos Alcaraz,12050,343226,34.322600,0.047479,0.211086791
+Australian Open 2026 men's singles,historical,sequential,1000000,42,1,2,Alex de Minaur,4080,47043,4.704300,0.021173,0.211086791
+Australian Open 2026 men's singles,historical,sequential,1000000,42,1,3,Alexander Zverev,5105,115532,11.553200,0.031966,0.211086791
+Australian Open 2026 men's singles,historical,sequential,1000000,42,1,4,Learner Tien,1540,6668,0.666800,0.008139,0.211086791
+Australian Open 2026 men's singles,historical,sequential,1000000,42,1,5,Lorenzo Musetti,4105,53648,5.364800,0.022532,0.211086791
+Australian Open 2026 men's singles,historical,sequential,1000000,42,1,6,Novak Djokovic,4780,75111,7.511100,0.026357,0.211086791
+Australian Open 2026 men's singles,historical,sequential,1000000,42,1,7,Ben Shelton,4000,42850,4.285000,0.020252,0.211086791
+Australian Open 2026 men's singles,historical,sequential,1000000,42,1,8,Jannik Sinner,11500,315922,31.592200,0.046488,0.211086791
+Australian Open 2026 men's singles,historical,parallel,1000000,42,4,1,Carlos Alcaraz,12050,343226,34.322600,0.047479,0.062499250
+Australian Open 2026 men's singles,historical,parallel,1000000,42,4,2,Alex de Minaur,4080,47043,4.704300,0.021173,0.062499250
+Australian Open 2026 men's singles,historical,parallel,1000000,42,4,3,Alexander Zverev,5105,115532,11.553200,0.031966,0.062499250
+Australian Open 2026 men's singles,historical,parallel,1000000,42,4,4,Learner Tien,1540,6668,0.666800,0.008139,0.062499250
+Australian Open 2026 men's singles,historical,parallel,1000000,42,4,5,Lorenzo Musetti,4105,53648,5.364800,0.022532,0.062499250
+Australian Open 2026 men's singles,historical,parallel,1000000,42,4,6,Novak Djokovic,4780,75111,7.511100,0.026357,0.062499250
+Australian Open 2026 men's singles,historical,parallel,1000000,42,4,7,Ben Shelton,4000,42850,4.285000,0.020252,0.062499250
+Australian Open 2026 men's singles,historical,parallel,1000000,42,4,8,Jannik Sinner,11500,315922,31.592200,0.046488,0.062499250
+Australian Open 2026 men's singles,seeded,sequential,1000000,42,1,1,Carlos Alcaraz,12050,397019,39.701900,0.048928,0.215649291
+Australian Open 2026 men's singles,seeded,sequential,1000000,42,1,2,Alex de Minaur,4080,48571,4.857100,0.021497,0.215649291
+Australian Open 2026 men's singles,seeded,sequential,1000000,42,1,3,Alexander Zverev,5105,79661,7.966100,0.027077,0.215649291
+Australian Open 2026 men's singles,seeded,sequential,1000000,42,1,4,Learner Tien,1540,5187,0.518700,0.007183,0.215649291
+Australian Open 2026 men's singles,seeded,sequential,1000000,42,1,5,Lorenzo Musetti,4105,51847,5.184700,0.022172,0.215649291
+Australian Open 2026 men's singles,seeded,sequential,1000000,42,1,6,Novak Djokovic,4780,72651,7.265100,0.025956,0.215649291
+Australian Open 2026 men's singles,seeded,sequential,1000000,42,1,7,Ben Shelton,4000,40564,4.056400,0.019728,0.215649291
+Australian Open 2026 men's singles,seeded,sequential,1000000,42,1,8,Jannik Sinner,11500,304500,30.450000,0.046020,0.215649291
+Australian Open 2026 men's singles,seeded,parallel,1000000,42,4,1,Carlos Alcaraz,12050,397019,39.701900,0.048928,0.062070167
+Australian Open 2026 men's singles,seeded,parallel,1000000,42,4,2,Alex de Minaur,4080,48571,4.857100,0.021497,0.062070167
+Australian Open 2026 men's singles,seeded,parallel,1000000,42,4,3,Alexander Zverev,5105,79661,7.966100,0.027077,0.062070167
+Australian Open 2026 men's singles,seeded,parallel,1000000,42,4,4,Learner Tien,1540,5187,0.518700,0.007183,0.062070167
+Australian Open 2026 men's singles,seeded,parallel,1000000,42,4,5,Lorenzo Musetti,4105,51847,5.184700,0.022172,0.062070167
+Australian Open 2026 men's singles,seeded,parallel,1000000,42,4,6,Novak Djokovic,4780,72651,7.265100,0.025956,0.062070167
+Australian Open 2026 men's singles,seeded,parallel,1000000,42,4,7,Ben Shelton,4000,40564,4.056400,0.019728,0.062070167
+Australian Open 2026 men's singles,seeded,parallel,1000000,42,4,8,Jannik Sinner,11500,304500,30.450000,0.046020,0.062070167
+Australian Open 2026 men's singles,random,sequential,1000000,42,1,1,Carlos Alcaraz,12050,329528,32.952800,0.047004,0.255984542
+Australian Open 2026 men's singles,random,sequential,1000000,42,1,2,Alex de Minaur,4080,61211,6.121100,0.023972,0.255984542
+Australian Open 2026 men's singles,random,sequential,1000000,42,1,3,Alexander Zverev,5105,91061,9.106100,0.028770,0.255984542
+Australian Open 2026 men's singles,random,sequential,1000000,42,1,4,Learner Tien,1540,7383,0.738300,0.008561,0.255984542
+Australian Open 2026 men's singles,random,sequential,1000000,42,1,5,Lorenzo Musetti,4105,61734,6.173400,0.024067,0.255984542
+Australian Open 2026 men's singles,random,sequential,1000000,42,1,6,Novak Djokovic,4780,80879,8.087900,0.027265,0.255984542
+Australian Open 2026 men's singles,random,sequential,1000000,42,1,7,Ben Shelton,4000,58609,5.860900,0.023489,0.255984542
+Australian Open 2026 men's singles,random,sequential,1000000,42,1,8,Jannik Sinner,11500,309595,30.959500,0.046233,0.255984542
+Australian Open 2026 men's singles,random,parallel,1000000,42,4,1,Carlos Alcaraz,12050,329528,32.952800,0.047004,0.070805750
+Australian Open 2026 men's singles,random,parallel,1000000,42,4,2,Alex de Minaur,4080,61211,6.121100,0.023972,0.070805750
+Australian Open 2026 men's singles,random,parallel,1000000,42,4,3,Alexander Zverev,5105,91061,9.106100,0.028770,0.070805750
+Australian Open 2026 men's singles,random,parallel,1000000,42,4,4,Learner Tien,1540,7383,0.738300,0.008561,0.070805750
+Australian Open 2026 men's singles,random,parallel,1000000,42,4,5,Lorenzo Musetti,4105,61734,6.173400,0.024067,0.070805750
+Australian Open 2026 men's singles,random,parallel,1000000,42,4,6,Novak Djokovic,4780,80879,8.087900,0.027265,0.070805750
+Australian Open 2026 men's singles,random,parallel,1000000,42,4,7,Ben Shelton,4000,58609,5.860900,0.023489,0.070805750
+Australian Open 2026 men's singles,random,parallel,1000000,42,4,8,Jannik Sinner,11500,309595,30.959500,0.046233,0.070805750
+Roland Garros 2026 men's singles,historical,sequential,1000000,42,1,1,Matteo Berrettini,585,12505,1.250500,0.011112,0.213102375
+Roland Garros 2026 men's singles,historical,sequential,1000000,42,1,2,Matteo Arnaldi,586,12674,1.267400,0.011186,0.213102375
+Roland Garros 2026 men's singles,historical,sequential,1000000,42,1,3,Félix Auger-Aliassime,4050,294083,29.408300,0.045563,0.213102375
+Roland Garros 2026 men's singles,historical,sequential,1000000,42,1,4,Flavio Cobolli,2340,120229,12.022900,0.032523,0.213102375
+Roland Garros 2026 men's singles,historical,sequential,1000000,42,1,5,Jakub Menšík,1550,54362,5.436200,0.022673,0.213102375
+Roland Garros 2026 men's singles,historical,sequential,1000000,42,1,6,João Fonseca,1435,45779,4.577900,0.020901,0.213102375
+Roland Garros 2026 men's singles,historical,sequential,1000000,42,1,7,Rafael Jódar,1461,37232,3.723200,0.018933,0.213102375
+Roland Garros 2026 men's singles,historical,sequential,1000000,42,1,8,Alexander Zverev,5705,423136,42.313600,0.049406,0.213102375
+Roland Garros 2026 men's singles,historical,parallel,1000000,42,4,1,Matteo Berrettini,585,12505,1.250500,0.011112,0.062679958
+Roland Garros 2026 men's singles,historical,parallel,1000000,42,4,2,Matteo Arnaldi,586,12674,1.267400,0.011186,0.062679958
+Roland Garros 2026 men's singles,historical,parallel,1000000,42,4,3,Félix Auger-Aliassime,4050,294083,29.408300,0.045563,0.062679958
+Roland Garros 2026 men's singles,historical,parallel,1000000,42,4,4,Flavio Cobolli,2340,120229,12.022900,0.032523,0.062679958
+Roland Garros 2026 men's singles,historical,parallel,1000000,42,4,5,Jakub Menšík,1550,54362,5.436200,0.022673,0.062679958
+Roland Garros 2026 men's singles,historical,parallel,1000000,42,4,6,João Fonseca,1435,45779,4.577900,0.020901,0.062679958
+Roland Garros 2026 men's singles,historical,parallel,1000000,42,4,7,Rafael Jódar,1461,37232,3.723200,0.018933,0.062679958
+Roland Garros 2026 men's singles,historical,parallel,1000000,42,4,8,Alexander Zverev,5705,423136,42.313600,0.049406,0.062679958
+Roland Garros 2026 men's singles,seeded,sequential,1000000,42,1,1,Matteo Berrettini,585,4564,0.456400,0.006740,0.213961167
+Roland Garros 2026 men's singles,seeded,sequential,1000000,42,1,2,Matteo Arnaldi,586,4568,0.456800,0.006743,0.213961167
+Roland Garros 2026 men's singles,seeded,sequential,1000000,42,1,3,Félix Auger-Aliassime,4050,299140,29.914000,0.045788,0.213961167
+Roland Garros 2026 men's singles,seeded,sequential,1000000,42,1,4,Flavio Cobolli,2340,100478,10.047800,0.030064,0.213961167
+Roland Garros 2026 men's singles,seeded,sequential,1000000,42,1,5,Jakub Menšík,1550,47517,4.751700,0.021274,0.213961167
+Roland Garros 2026 men's singles,seeded,sequential,1000000,42,1,6,João Fonseca,1435,34414,3.441400,0.018229,0.213961167
+Roland Garros 2026 men's singles,seeded,sequential,1000000,42,1,7,Rafael Jódar,1461,41322,4.132200,0.019903,0.213961167
+Roland Garros 2026 men's singles,seeded,sequential,1000000,42,1,8,Alexander Zverev,5705,467997,46.799700,0.049897,0.213961167
+Roland Garros 2026 men's singles,seeded,parallel,1000000,42,4,1,Matteo Berrettini,585,4564,0.456400,0.006740,0.070539167
+Roland Garros 2026 men's singles,seeded,parallel,1000000,42,4,2,Matteo Arnaldi,586,4568,0.456800,0.006743,0.070539167
+Roland Garros 2026 men's singles,seeded,parallel,1000000,42,4,3,Félix Auger-Aliassime,4050,299140,29.914000,0.045788,0.070539167
+Roland Garros 2026 men's singles,seeded,parallel,1000000,42,4,4,Flavio Cobolli,2340,100478,10.047800,0.030064,0.070539167
+Roland Garros 2026 men's singles,seeded,parallel,1000000,42,4,5,Jakub Menšík,1550,47517,4.751700,0.021274,0.070539167
+Roland Garros 2026 men's singles,seeded,parallel,1000000,42,4,6,João Fonseca,1435,34414,3.441400,0.018229,0.070539167
+Roland Garros 2026 men's singles,seeded,parallel,1000000,42,4,7,Rafael Jódar,1461,41322,4.132200,0.019903,0.070539167
+Roland Garros 2026 men's singles,seeded,parallel,1000000,42,4,8,Alexander Zverev,5705,467997,46.799700,0.049897,0.070539167
+Roland Garros 2026 men's singles,random,sequential,1000000,42,1,1,Matteo Berrettini,585,8127,0.812700,0.008978,0.245034125
+Roland Garros 2026 men's singles,random,sequential,1000000,42,1,2,Matteo Arnaldi,586,8185,0.818500,0.009010,0.245034125
+Roland Garros 2026 men's singles,random,sequential,1000000,42,1,3,Félix Auger-Aliassime,4050,272771,27.277100,0.044538,0.245034125
+Roland Garros 2026 men's singles,random,sequential,1000000,42,1,4,Flavio Cobolli,2340,123197,12.319700,0.032866,0.245034125
+Roland Garros 2026 men's singles,random,sequential,1000000,42,1,5,Jakub Menšík,1550,61631,6.163100,0.024048,0.245034125
+Roland Garros 2026 men's singles,random,sequential,1000000,42,1,6,João Fonseca,1435,53399,5.339900,0.022483,0.245034125
+Roland Garros 2026 men's singles,random,sequential,1000000,42,1,7,Rafael Jódar,1461,55088,5.508800,0.022815,0.245034125
+Roland Garros 2026 men's singles,random,sequential,1000000,42,1,8,Alexander Zverev,5705,417602,41.760200,0.049316,0.245034125
+Roland Garros 2026 men's singles,random,parallel,1000000,42,4,1,Matteo Berrettini,585,8127,0.812700,0.008978,0.063398209
+Roland Garros 2026 men's singles,random,parallel,1000000,42,4,2,Matteo Arnaldi,586,8185,0.818500,0.009010,0.063398209
+Roland Garros 2026 men's singles,random,parallel,1000000,42,4,3,Félix Auger-Aliassime,4050,272771,27.277100,0.044538,0.063398209
+Roland Garros 2026 men's singles,random,parallel,1000000,42,4,4,Flavio Cobolli,2340,123197,12.319700,0.032866,0.063398209
+Roland Garros 2026 men's singles,random,parallel,1000000,42,4,5,Jakub Menšík,1550,61631,6.163100,0.024048,0.063398209
+Roland Garros 2026 men's singles,random,parallel,1000000,42,4,6,João Fonseca,1435,53399,5.339900,0.022483,0.063398209
+Roland Garros 2026 men's singles,random,parallel,1000000,42,4,7,Rafael Jódar,1461,55088,5.508800,0.022815,0.063398209
+Roland Garros 2026 men's singles,random,parallel,1000000,42,4,8,Alexander Zverev,5705,417602,41.760200,0.049316,0.063398209
+Wimbledon 2026 men's singles,historical,sequential,1000000,42,1,1,Jannik Sinner,13450,526209,52.620900,0.049931,0.208561500
+Wimbledon 2026 men's singles,historical,sequential,1000000,42,1,2,Jan-Lennard Struff,804,1419,0.141900,0.003764,0.208561500
+Wimbledon 2026 men's singles,historical,sequential,1000000,42,1,3,Félix Auger-Aliassime,4390,71791,7.179100,0.025814,0.208561500
+Wimbledon 2026 men's singles,historical,sequential,1000000,42,1,4,Novak Djokovic,3760,50980,5.098000,0.021996,0.208561500
+Wimbledon 2026 men's singles,historical,sequential,1000000,42,1,5,Flavio Cobolli,3460,90981,9.098100,0.028758,0.208561500
+Wimbledon 2026 men's singles,historical,sequential,1000000,42,1,6,Arthur Fery,547,751,0.075100,0.002739,0.208561500
+Wimbledon 2026 men's singles,historical,sequential,1000000,42,1,7,Taylor Fritz,3715,56097,5.609700,0.023011,0.208561500
+Wimbledon 2026 men's singles,historical,sequential,1000000,42,1,8,Alexander Zverev,7190,201772,20.177200,0.040132,0.208561500
+Wimbledon 2026 men's singles,historical,parallel,1000000,42,4,1,Jannik Sinner,13450,526209,52.620900,0.049931,0.055981459
+Wimbledon 2026 men's singles,historical,parallel,1000000,42,4,2,Jan-Lennard Struff,804,1419,0.141900,0.003764,0.055981459
+Wimbledon 2026 men's singles,historical,parallel,1000000,42,4,3,Félix Auger-Aliassime,4390,71791,7.179100,0.025814,0.055981459
+Wimbledon 2026 men's singles,historical,parallel,1000000,42,4,4,Novak Djokovic,3760,50980,5.098000,0.021996,0.055981459
+Wimbledon 2026 men's singles,historical,parallel,1000000,42,4,5,Flavio Cobolli,3460,90981,9.098100,0.028758,0.055981459
+Wimbledon 2026 men's singles,historical,parallel,1000000,42,4,6,Arthur Fery,547,751,0.075100,0.002739,0.055981459
+Wimbledon 2026 men's singles,historical,parallel,1000000,42,4,7,Taylor Fritz,3715,56097,5.609700,0.023011,0.055981459
+Wimbledon 2026 men's singles,historical,parallel,1000000,42,4,8,Alexander Zverev,7190,201772,20.177200,0.040132,0.055981459
+Wimbledon 2026 men's singles,seeded,sequential,1000000,42,1,1,Jannik Sinner,13450,529752,52.975200,0.049911,0.212184166
+Wimbledon 2026 men's singles,seeded,sequential,1000000,42,1,2,Jan-Lennard Struff,804,1481,0.148100,0.003846,0.212184166
+Wimbledon 2026 men's singles,seeded,sequential,1000000,42,1,3,Félix Auger-Aliassime,4390,76192,7.619200,0.026531,0.212184166
+Wimbledon 2026 men's singles,seeded,sequential,1000000,42,1,4,Novak Djokovic,3760,50362,5.036200,0.021869,0.212184166
+Wimbledon 2026 men's singles,seeded,sequential,1000000,42,1,5,Flavio Cobolli,3460,45123,4.512300,0.020757,0.212184166
+Wimbledon 2026 men's singles,seeded,sequential,1000000,42,1,6,Arthur Fery,547,487,0.048700,0.002206,0.212184166
+Wimbledon 2026 men's singles,seeded,sequential,1000000,42,1,7,Taylor Fritz,3715,48834,4.883400,0.021552,0.212184166
+Wimbledon 2026 men's singles,seeded,sequential,1000000,42,1,8,Alexander Zverev,7190,247769,24.776900,0.043172,0.212184166
+Wimbledon 2026 men's singles,seeded,parallel,1000000,42,4,1,Jannik Sinner,13450,529752,52.975200,0.049911,0.063003792
+Wimbledon 2026 men's singles,seeded,parallel,1000000,42,4,2,Jan-Lennard Struff,804,1481,0.148100,0.003846,0.063003792
+Wimbledon 2026 men's singles,seeded,parallel,1000000,42,4,3,Félix Auger-Aliassime,4390,76192,7.619200,0.026531,0.063003792
+Wimbledon 2026 men's singles,seeded,parallel,1000000,42,4,4,Novak Djokovic,3760,50362,5.036200,0.021869,0.063003792
+Wimbledon 2026 men's singles,seeded,parallel,1000000,42,4,5,Flavio Cobolli,3460,45123,4.512300,0.020757,0.063003792
+Wimbledon 2026 men's singles,seeded,parallel,1000000,42,4,6,Arthur Fery,547,487,0.048700,0.002206,0.063003792
+Wimbledon 2026 men's singles,seeded,parallel,1000000,42,4,7,Taylor Fritz,3715,48834,4.883400,0.021552,0.063003792
+Wimbledon 2026 men's singles,seeded,parallel,1000000,42,4,8,Alexander Zverev,7190,247769,24.776900,0.043172,0.063003792
+Wimbledon 2026 men's singles,random,sequential,1000000,42,1,1,Jannik Sinner,13450,463751,46.375100,0.049868,0.262298792
+Wimbledon 2026 men's singles,random,sequential,1000000,42,1,2,Jan-Lennard Struff,804,3109,0.310900,0.005567,0.262298792
+Wimbledon 2026 men's singles,random,sequential,1000000,42,1,3,Félix Auger-Aliassime,4390,100586,10.058600,0.030078,0.262298792
+Wimbledon 2026 men's singles,random,sequential,1000000,42,1,4,Novak Djokovic,3760,77146,7.714600,0.026682,0.262298792
+Wimbledon 2026 men's singles,random,sequential,1000000,42,1,5,Flavio Cobolli,3460,67375,6.737500,0.025067,0.262298792
+Wimbledon 2026 men's singles,random,sequential,1000000,42,1,6,Arthur Fery,547,1130,0.113000,0.003360,0.262298792
+Wimbledon 2026 men's singles,random,sequential,1000000,42,1,7,Taylor Fritz,3715,75972,7.597200,0.026495,0.262298792
+Wimbledon 2026 men's singles,random,sequential,1000000,42,1,8,Alexander Zverev,7190,210931,21.093100,0.040797,0.262298792
+Wimbledon 2026 men's singles,random,parallel,1000000,42,4,1,Jannik Sinner,13450,463751,46.375100,0.049868,0.160545583
+Wimbledon 2026 men's singles,random,parallel,1000000,42,4,2,Jan-Lennard Struff,804,3109,0.310900,0.005567,0.160545583
+Wimbledon 2026 men's singles,random,parallel,1000000,42,4,3,Félix Auger-Aliassime,4390,100586,10.058600,0.030078,0.160545583
+Wimbledon 2026 men's singles,random,parallel,1000000,42,4,4,Novak Djokovic,3760,77146,7.714600,0.026682,0.160545583
+Wimbledon 2026 men's singles,random,parallel,1000000,42,4,5,Flavio Cobolli,3460,67375,6.737500,0.025067,0.160545583
+Wimbledon 2026 men's singles,random,parallel,1000000,42,4,6,Arthur Fery,547,1130,0.113000,0.003360,0.160545583
+Wimbledon 2026 men's singles,random,parallel,1000000,42,4,7,Taylor Fritz,3715,75972,7.597200,0.026495,0.160545583
+Wimbledon 2026 men's singles,random,parallel,1000000,42,4,8,Alexander Zverev,7190,210931,21.093100,0.040797,0.160545583
+US Open 2026 men's singles,historical,sequential,1000000,42,1,1,Alexander Zverev,7790,484414,48.441400,0.049976,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,2,Botic van de Zandschulp,868,7289,0.728900,0.008506,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,3,Karen Khachanov,1050,13894,1.389400,0.011705,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,4,Alexander Blockx,1396,28216,2.821600,0.016559,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,5,Frances Tiafoe,2680,82417,8.241700,0.027500,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,6,Alex Michelsen,1070,9375,0.937500,0.009637,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,7,Ben Shelton,3480,82858,8.285800,0.027567,0.247667166
+US Open 2026 men's singles,historical,sequential,1000000,42,1,8,Carlos Alcaraz,7160,291537,29.153700,0.045447,0.247667166
+US Open 2026 men's singles,historical,parallel,1000000,42,4,1,Alexander Zverev,7790,484414,48.441400,0.049976,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,2,Botic van de Zandschulp,868,7289,0.728900,0.008506,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,3,Karen Khachanov,1050,13894,1.389400,0.011705,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,4,Alexander Blockx,1396,28216,2.821600,0.016559,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,5,Frances Tiafoe,2680,82417,8.241700,0.027500,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,6,Alex Michelsen,1070,9375,0.937500,0.009637,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,7,Ben Shelton,3480,82858,8.285800,0.027567,0.110901708
+US Open 2026 men's singles,historical,parallel,1000000,42,4,8,Carlos Alcaraz,7160,291537,29.153700,0.045447,0.110901708
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,1,Alexander Zverev,7790,420750,42.075000,0.049368,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,2,Botic van de Zandschulp,868,4674,0.467400,0.006821,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,3,Karen Khachanov,1050,7058,0.705800,0.008371,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,4,Alexander Blockx,1396,15630,1.563000,0.012404,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,5,Frances Tiafoe,2680,72001,7.200100,0.025849,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,6,Alex Michelsen,1070,7777,0.777700,0.008784,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,7,Ben Shelton,3480,117250,11.725000,0.032172,0.219831292
+US Open 2026 men's singles,seeded,sequential,1000000,42,1,8,Carlos Alcaraz,7160,354860,35.486000,0.047847,0.219831292
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,1,Alexander Zverev,7790,420750,42.075000,0.049368,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,2,Botic van de Zandschulp,868,4674,0.467400,0.006821,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,3,Karen Khachanov,1050,7058,0.705800,0.008371,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,4,Alexander Blockx,1396,15630,1.563000,0.012404,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,5,Frances Tiafoe,2680,72001,7.200100,0.025849,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,6,Alex Michelsen,1070,7777,0.777700,0.008784,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,7,Ben Shelton,3480,117250,11.725000,0.032172,0.064972792
+US Open 2026 men's singles,seeded,parallel,1000000,42,4,8,Carlos Alcaraz,7160,354860,35.486000,0.047847,0.064972792
+US Open 2026 men's singles,random,sequential,1000000,42,1,1,Alexander Zverev,7790,381678,38.167800,0.048580,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,2,Botic van de Zandschulp,868,8995,0.899500,0.009441,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,3,Karen Khachanov,1050,13907,1.390700,0.011711,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,4,Alexander Blockx,1396,24968,2.496800,0.015603,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,5,Frances Tiafoe,2680,84285,8.428500,0.027781,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,6,Alex Michelsen,1070,14347,1.434700,0.011892,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,7,Ben Shelton,3480,127603,12.760300,0.033365,0.247779541
+US Open 2026 men's singles,random,sequential,1000000,42,1,8,Carlos Alcaraz,7160,344217,34.421700,0.047511,0.247779541
+US Open 2026 men's singles,random,parallel,1000000,42,4,1,Alexander Zverev,7790,381678,38.167800,0.048580,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,2,Botic van de Zandschulp,868,8995,0.899500,0.009441,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,3,Karen Khachanov,1050,13907,1.390700,0.011711,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,4,Alexander Blockx,1396,24968,2.496800,0.015603,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,5,Frances Tiafoe,2680,84285,8.428500,0.027781,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,6,Alex Michelsen,1070,14347,1.434700,0.011892,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,7,Ben Shelton,3480,127603,12.760300,0.033365,0.068511583
+US Open 2026 men's singles,random,parallel,1000000,42,4,8,Carlos Alcaraz,7160,344217,34.421700,0.047511,0.068511583

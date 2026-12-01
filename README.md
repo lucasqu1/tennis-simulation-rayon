@@ -1,24 +1,36 @@
-# Tennis tournament simulator — final project draft
+# Tennis Tournament Simulation with Rayon
 
-This Rust command-line application compares championship probabilities in seeded and randomly drawn eight-player tennis tournaments. It also compares sequential simulation with Rayon parallel execution, while requiring both implementations to produce exactly the same championship counts for the same inputs.
+A Rust command-line application that estimates championship probabilities in eight-player tennis tournaments using Monte Carlo simulation. It compares seeded, random, and imported historical draws, and runs the same experiment sequentially and in parallel with Rayon. For identical inputs, both implementations produce exactly the same championship counts.
 
-This is an editable project draft. The simulator, JSON tournament importing, CSV export, tests, and experiments work. It includes quarterfinal-stage simulations of all four **2026 men's Grand Slams**, with actual draws and historical ranking-point strengths. Fitting or calibrating a model remains a follow-up; the imported experiments use an untuned baseline.
+The project explores how bracket placement affects a player's chance of winning and how much parallel execution speeds up independent simulations. It includes four fictional strength scenarios, JSON inputs for the quarterfinals of the four 2026 men's Grand Slams, CSV exports, automated correctness checks, and recorded experiments. The imported tournaments use ranking points as an untuned baseline for player strength.
+
+[Build and run](#build-and-run) · [CLI options](#cli-options) · [Tournament imports](#import-a-tournament-and-run-the-2026-slams) · [Model](#model-and-bracket-policies) · [Results](#evaluation-and-recorded-results) · [Tests](#correctness-checks)
 
 ## Build and run
 
-Use a current stable Rust toolchain with Cargo. This draft was tested with Rust 1.98.1. Cargo downloads the dependencies on the first build; `Cargo.lock` is included to preserve their versions. Python 3 is needed only for the experiment script.
+Requirements: Rust and Cargo. The project uses Rust 2024 edition, and the recorded experiments used Rust 1.98.1. Python 3 is needed only for the evaluation scripts and their tests; they use the standard library and require no additional Python packages.
 
-From this directory:
+Clone the repository:
 
 ```sh
-cargo run --release --locked -- --scenario gradual --trials 100000 --seed 42 --mode compare --threads 4
+git clone https://github.com/lucasqu1/tennis-simulation-rayon.git
+cd tennis-simulation-rayon
 ```
 
-The command simulates 100,000 tournaments **per bracket policy, per implementation**. It prints one championship table for each policy, the two execution times, and `Counts match exactly.` if the sequential and parallel results agree. A mismatch produces an error and a nonzero exit status.
+From the project directory, run the default comparison:
 
-The championship rows are reproducible. Timings and speedups depend on the machine and other work running on it. See [the captured example output](results/example.txt).
+```sh
+cargo run --release --locked -- \
+  --scenario gradual --trials 100000 --seed 42 --mode compare --threads 4
+```
 
-Other examples:
+Cargo downloads dependencies on the first build. `--locked` uses the dependency versions in `Cargo.lock`, and `--release` enables the optimized build used for the recorded benchmarks.
+
+The command simulates 100,000 tournaments **per bracket policy, per implementation**: seeded and random brackets, each run sequentially and in parallel with four workers. It prints championship counts and percentages for all eight players, execution times, and `Counts match exactly.` for each policy. A mismatch produces an error and a nonzero exit status.
+
+Championship counts are reproducible for the same inputs, code, and locked dependencies. Timings and speedups depend on the machine and other work running on it. Commands below also run from the project directory.
+
+## CLI options
 
 ```sh
 # Help and available arguments
@@ -36,20 +48,22 @@ cargo run --release --locked -- --scenario gradual --trials 100000 --seed 42 --t
 
 | Argument | Default | Meaning |
 | --- | --- | --- |
-| `--scenario` | `gradual` | `equal`, `gradual`, `top-heavy`, or `one-favorite` |
+| `--scenario` | `gradual` without an import | `equal`, `gradual`, `top-heavy`, or `one-favorite` |
 | `--tournament FILE` | None | Import eight players and a historical bracket; mutually exclusive with `--scenario` |
 | `--trials` | `100000` | Positive number of tournaments for each policy |
 | `--seed` | `42` | Unsigned 64-bit random seed; zero is valid |
-| `--bracket` | `historical` with an import; otherwise `both` | `historical`, `seeded`, `random`, `both` (seeded + random), or `all` |
+| `--bracket` | `historical` with an import; otherwise `both` | `historical`, `seeded`, `random`, `both` (seeded + random), or `all` (all three); `historical` and `all` require `--tournament` |
 | `--mode` | `compare` | `sequential`, `parallel`, or `compare` |
 | `--threads` | Rayon default | Positive worker count, used by parallel runs |
 | `--format` | `table` | Human-readable `table` or machine-readable `csv` |
 
-CSV rows include the field name, bracket, execution mode, trial count, RNG seed, worker count, player ID, player name, strength, championship count, percentage, estimated standard error in percentage points, and elapsed seconds. `player_id` is the one-based position in the input array, not a world rank or tournament seed. In compare mode the championship rows appear once per execution mode. The same elapsed time is repeated on all eight rows of a run; do not sum those eight copies. The original files in `results/` retain the older `scenario` and `player_seed` column names; new exports use `field` and `player_id`.
+CSV rows include the field name, bracket, execution mode, trial count, RNG seed, worker count, player ID, player name, strength, championship count, percentage, estimated standard error in percentage points, and elapsed seconds. `player_id` is the one-based position in the input array, independent of world rank or tournament seed.
+
+In compare mode, championship rows appear once per execution mode. The same elapsed time is repeated on all eight rows of a run; it represents one measurement, so do not sum those copies. The original synthetic experiment files in `results/` retain the older `scenario` and `player_seed` column names; current exports use `field` and `player_id`.
 
 ## Import a tournament and run the 2026 Slams
 
-From this directory:
+The included JSON files supply the eight quarterfinalists, a historical draw, ranking-point strengths, and recorded match results for each event.
 
 ```sh
 # Actual Wimbledon quarterfinal draw; check sequential versus parallel counts
@@ -57,12 +71,6 @@ cargo run --release --locked -- --tournament data/tournaments/2026/wimbledon.jso
 
 # Compare the historical, theoretical seeded, and random brackets
 cargo run --release --locked -- --tournament data/tournaments/2026/us-open.json --bracket all --threads 4
-
-# Run all four imported Slams with one million trials per policy and mode
-python3 scripts/evaluate_tournaments.py
-
-# Write a new experiment without replacing the included results
-python3 scripts/evaluate_tournaments.py --trials 100000 --seed 7 --out-dir results/slams-new-run
 ```
 
 An import is one JSON file containing eight players, positive strengths, a permutation of their indices describing the historical draw, and a strength-model description. Sources, ranking date, surface, notes, and actual results can also be included. The [import format and source notes](data/tournaments/README.md) explain each field. Copy one of the four files to add another event; pass its path to `--tournament`.
@@ -73,7 +81,7 @@ The imported baseline sets **strength equal to ranking points** from each event'
 
 ### Recorded historical results
 
-Release mode, one million trials per policy, RNG seed 42, four Rayon workers. Counts agreed exactly between execution modes for all twelve event/policy combinations. Each row below reports the actual champion's simulated championship probability under each policy.
+The recorded run used release mode, one million trials per policy and execution mode, RNG seed 42, and four Rayon workers. Counts agreed exactly between execution modes for all twelve event/policy combinations. Each row below reports the actual champion's simulated championship probability under each policy, as saved in [summary.csv](results/slams-2026/summary.csv).
 
 | Event | Actual champion | Historical draw | Theoretical seeded | Random draw | Correct picks in completed matches |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -84,9 +92,11 @@ Release mode, one million trials per policy, RNG seed 42, four Rayon workers. Co
 
 The historical draw was more favorable to the eventual US Open champion than the theoretical seeded arrangement under this model. This illustrates why the imported historical policy is distinct from the original fully seeded policy.
 
-Match evaluation uses the **actual matchups**, including the real semifinals and final, with strengths frozen at the ranking snapshot. It is a separate calculation from the simulated championship frequencies. The model's favored player won **19 of 24 completed matches (79.17%)**. The mean binary Brier score was **0.159551**, versus **0.25** for always predicting 50/50. For a given player, Brier score is `(predicted probability - actual outcome)^2`, averaged over matches; the outcome is 1 for a win and 0 for a loss. Exact 50/50 predictions receive half credit for classification accuracy.
+Match evaluation uses the **actual matchups**, including the real semifinals and final, with strengths frozen at the ranking snapshot. It is a separate calculation from the simulated championship frequencies. The model's favored player won **19 of 24 completed matches (79.17%)**. The mean binary Brier score was **0.159551**, versus **0.25** for always predicting 50/50; lower scores are better. For a given player, Brier score is `(predicted probability - actual outcome)^2`, averaged over matches; the outcome is 1 for a win and 0 for a loss. Exact 50/50 predictions receive half credit for classification accuracy. Individual predictions are saved in [match_predictions.csv](results/slams-2026/match_predictions.csv).
 
 Three retirements and one walkover are explicitly excluded from completed-match accuracy and Brier score: Musetti–Djokovic at the Australian Open, Berrettini–Arnaldi and Arnaldi–Cobolli at Roland Garros, and Khachanov–Blockx at the US Open. The simulation still plays seven hypothetical matches per trial. It does not anticipate those disruptions or force the observed winners. The actual champion was also the most likely simulated champion in all four cases, but four events and 24 completed matches are too few to establish general predictive accuracy. Running more simulations reduces Monte Carlo noise; it does not add real observations.
+
+The [run manifest](results/slams-2026/environment.json) records input hashes, source URLs, dependency-lock hash, and experiment settings. See [Reproduce the evaluation](#reproduce-the-evaluation) to run all four events together.
 
 ## Model and bracket policies
 
@@ -126,7 +136,7 @@ The random policy uniformly shuffles all eight players into the bracket before *
 
 ## Rust concepts explored
 
-The main additional topic is Rayon's parallel iterator API. In [src/lib.rs](src/lib.rs), `into_par_iter()` distributes trial indices, `fold()` accumulates private championship arrays, and `reduce()` combines those arrays. See the official [Rayon iterator documentation](https://docs.rs/rayon/1.11.0/rayon/iter/trait.ParallelIterator.html).
+Rayon's parallel iterator API distributes the independent simulations across workers. In [src/lib.rs](src/lib.rs), `into_par_iter()` distributes trial indices, `fold()` accumulates private championship arrays, and `reduce()` combines those arrays. See the official [Rayon iterator documentation](https://docs.rs/rayon/1.11.0/rayon/iter/trait.ParallelIterator.html).
 
 Ownership keeps the data flow simple. All tasks borrow the configuration and strengths immutably. Each trial owns its bracket and RNG. Each fold owns its `[u64; 8]` counters, which are moved into the reduction. No shared counter is mutated, so the simulation does not need a mutex or reference-counted ownership. Rayon requires shared references to be safe to share (`Sync`) and moved values to be safe to send (`Send`); these arrays and configuration types meet those requirements.
 
@@ -149,7 +159,8 @@ The explicit generator comes from [rand_chacha](https://docs.rs/rand_chacha/0.9.
 
 ## Evaluation and recorded results
 
-8 logical CPUs, Rust 1.98.1, release builds, and 4 Rayon workers. Apple M2 Chip.
+The synthetic experiments were recorded on an Apple M2 with eight logical CPUs, Rust 1.98.1, release builds, and four Rayon workers. The [environment record](results/environment.json) captures the toolchain, experiment settings, and timing method.
+
 ### Championship probabilities
 
 The outcome experiment uses 100,000 trials for every scenario and policy, with RNG seed 42. Sequential and parallel counts matched exactly for every case. Full player counts and percentages are in [outcomes.csv](results/outcomes.csv).
@@ -167,14 +178,14 @@ The complete gradual-strength comparison makes the tradeoff clearer:
 
 | Seed | Player | Strength | Seeded wins | Seeded % | Random wins | Random % |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| 1 | Avery | 8    | 33,555              | 33.555 | 27,147 | 27.147 |
-| 2 | Blake | 7 | 24,474                 | 24.474 | 22,575 | 22.575 |
-| 3 | Casey | 6 | 17,208                 | 17.208 | 18,196 | 18.196 |
-| 4 | Drew | 5 | 11,493                  | 11.493 | 13,838 | 13.838 |
-| 5 | Emery | 4 | 7,267                  | 7.267 | 9,622 | 9.622 |
-| 6 | Finley | 3 | 4,039                 | 4.039 | 5,625 | 5.625 |
-| 7 | Gray | 2 | 1,662                   | 1.662 | 2,455 | 2.455 |
-| 8 | Harper | 1 | 302                   | 0.302 | 542 | 0.542 |
+| 1 | Avery | 8 | 33,555 | 33.555 | 27,147 | 27.147 |
+| 2 | Blake | 7 | 24,474 | 24.474 | 22,575 | 22.575 |
+| 3 | Casey | 6 | 17,208 | 17.208 | 18,196 | 18.196 |
+| 4 | Drew | 5 | 11,493 | 11.493 | 13,838 | 13.838 |
+| 5 | Emery | 4 | 7,267 | 7.267 | 9,622 | 9.622 |
+| 6 | Finley | 3 | 4,039 | 4.039 | 5,625 | 5.625 |
+| 7 | Gray | 2 | 1,662 | 1.662 | 2,455 | 2.455 |
+| 8 | Harper | 1 | 302 | 0.302 | 542 | 0.542 |
 
 In this gradual scenario, the fixed seeded bracket benefits the strongest two players and reduces the other players' championship chances. In the top-heavy scenario, the top two win a combined 83.158% of seeded tournaments versus 76.297% of random tournaments. These conclusions describe the specified strengths and bracket, rather than a universal guarantee for every strength distribution.
 
@@ -203,24 +214,36 @@ The Python script alternates sequential-first and parallel-first order between r
 
 ### Reproduce the evaluation
 
+Both scripts build the release binary and check that sequential and parallel counts match. These commands use the recorded experiment settings and write to separate directories:
+
+```sh
+# Synthetic scenarios and repeated runtime measurements
+python3 scripts/evaluate.py \
+  --trials 100000 --threads 4 --repeats 5 --seed 42 --out-dir results/new-run
+
+# All four imported Grand Slams and completed-match evaluation
+python3 scripts/evaluate_tournaments.py \
+  --trials 1000000 --threads 4 --seed 42 --out-dir results/slams-new-run
+```
+
+`evaluate.py` writes `outcomes.csv`, `benchmark_runs.csv`, `benchmark_summary.csv`, and `environment.json`. Its `--sizes` option changes the benchmark workloads; `--threads` changes the Rayon worker count.
+
+`evaluate_tournaments.py` writes per-event CSVs, combined championship counts, match predictions, a summary, and an input manifest. It accepts `--input-dir` for a different collection of tournament files. Its timings are single warmed measurements, so use the repeated synthetic benchmark when evaluating performance.
+
+Without `--out-dir`, the scripts overwrite their outputs in `results/` and `results/slams-2026/`, respectively. The README tables describe the checked-in measurements; new runs do not update those tables automatically. Keep the inputs, code, seed, and `Cargo.lock` unchanged to reproduce championship counts. Execution times will vary.
+
+## Correctness checks
+
+Run the test suites, formatting check, and Clippy from the project directory:
+
 ```sh
 cargo test --locked
 cargo fmt --all -- --check
 cargo clippy --locked --all-targets -- -D warnings
 python3 -m unittest discover -s scripts -p 'test_*.py'
-
-# Builds release mode, checks counts, and rewrites the four experiment files
-python3 scripts/evaluate.py --threads 4 --repeats 5
-
-# Keep the included measurements and write a new set elsewhere
-python3 scripts/evaluate.py --threads 2 --repeats 5 --out-dir results-two-workers
 ```
 
-The script also accepts `--trials`, `--sizes`, and `--seed`. It writes `outcomes.csv`, `benchmark_runs.csv`, `benchmark_summary.csv`, and `environment.json`. The README tables and example transcript are a snapshot of the included run; update them if you change the model or replace the data. Python uses only its standard library.
-
-## Correctness checks
-
-There are 19 Rust tests and 3 Python evaluation tests.
+The 19 Rust tests and 3 Python evaluation tests cover:
 
 - Seeded placement contains every player once and protects the top seeds.
 - Random draws are permutations and vary across trials.
@@ -236,3 +259,22 @@ There are 19 Rust tests and 3 Python evaluation tests.
 - Changing or removing valid actual results cannot change simulated counts. Evaluation tests check known Brier scores, ties, and retirement/walkover exclusions.
 
 The probability-tree oracle enumerates possible winners mathematically rather than calling the simulation's tournament loop. This helps catch a shared bug that merely comparing sequential and parallel implementations would miss. Statistical checks use fixed seeds and generous tolerances; they complement exact invariants rather than proving the generator's randomness.
+
+## Limitations
+
+The model assigns each player a fixed strength and draws one outcome for each match. It does not model points, sets, surface effects, fatigue, injuries, or changes in form. Ranking points are an uncalibrated strength proxy in the imported experiments. Their championship probabilities are conditional on the observed quarterfinal field.
+
+The experiments demonstrate bracket effects and reproducible parallel simulation under these assumptions. Evaluating predictive performance would require a larger collection of tournaments and a strength model fitted and assessed on separate data. Increasing the trial count improves the precision of the simulation estimates, but does not address model bias or the small number of observed matches.
+
+## Project structure
+
+| Path | Purpose |
+| --- | --- |
+| [src/lib.rs](src/lib.rs) | Match model, bracket policies, trial RNGs, and sequential/parallel simulation |
+| [src/main.rs](src/main.rs) | CLI arguments, timing, comparison checks, and table/CSV output |
+| [src/tournament.rs](src/tournament.rs) | Typed tournament inputs and JSON validation |
+| [src/tests.rs](src/tests.rs), [tests/](tests/) | Simulation unit tests and CLI/import integration tests |
+| [data/tournaments/](data/tournaments/) | Tournament JSON files, input format, and data-source notes |
+| [scripts/](scripts/) | Experiment runners and Python evaluation tests |
+| [results/](results/) | Recorded championship counts, benchmarks, and experiment metadata |
+| [PRESENTATION.md](PRESENTATION.md) | Presentation outline and demonstration commands |
